@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <p style="margin:0;flex:1;min-width:200px;">By clicking 'Accept all cookies', you agree to the storing of cookies on your device. <a href="cookies.html" style="color:#c9a84c;text-decoration:underline;">More information</a></p>
       <div style="display:flex;gap:0.8rem;flex-shrink:0;">
         <button onclick="document.getElementById('cookie-banner').remove();" style="padding:8px 20px;background:transparent;color:rgba(255,255,255,0.6);border:1px solid rgba(255,255,255,0.2);cursor:pointer;font-size:0.8rem;border-radius:2px;font-family:inherit;">Manage</button>
-        <button onclick="localStorage.setItem('lhc-cookies-accepted','true');document.getElementById('cookie-banner').remove();" style="padding:8px 20px;background:#c9a84c;color:#1a1a2e;border:none;cursor:pointer;font-size:0.8rem;font-weight:600;border-radius:2px;font-family:inherit;">Accept All</button>
+        <button onclick="localStorage.setItem('lhc-cookies-accepted','true');if(window.gtag){gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});}document.getElementById('cookie-banner').remove();" style="padding:8px 20px;background:#c9a84c;color:#1a1a2e;border:none;cursor:pointer;font-size:0.8rem;font-weight:600;border-radius:2px;font-family:inherit;">Accept All</button>
       </div></div>`;
     document.body.appendChild(b);
   }
